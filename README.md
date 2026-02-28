@@ -16,6 +16,18 @@ A VScode Extension for coding assistance powered by Google's Gemini.
 - Automatic code completion: Enhance your coding efficiency with AI-powered suggestions.
 - Configure settings: switch between different `Gemini models` and adjust parameters like `temperature`, `top_k` and `top_p`
 
+
+### 🖥️ Requirements
+
+Before using GeminiBot, ensure you have:
+
+    1. VS Code (latest version recommended)
+
+    2. Node.js (v16+ recommended)
+
+    3. A valid Google Gemini API Key
+
+
 ## 🛠️ Installation
 
 1. Open Visual Studio Code.
@@ -55,6 +67,17 @@ Select a block of code and press `Ctrl+Shift+R` to initiate the refactoring proc
 Gemini Bot provides ghosted inline suggestions by analyzing a few preceding lines of code. Press `Tab` to accept the suggestion and seamlessly integrate it into your code.
 
 ![](./media/recordings/autoCompletion.gif)
+
+
+### 🗂 Project Structure
+
+GeminiBot/
+│
+├── src/              # Main extension source code
+├── media/            # Icons and assets
+├── package.json      # Extension configuration
+├── tsconfig.json     # TypeScript configuration
+└── README.md
 
 ## License
 
